@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.8.2](https://github.com/masterpointio/terraform-aws-ssm-agent/compare/v1.8.1...v1.8.2) (2026-12-17)
+
+
+### Bug Fixes
+
+* **ci:** run lint and tf-test on pull_request ([#98](https://github.com/masterpointio/terraform-aws-ssm-agent/issues/98)) ([b9e376f](https://github.com/masterpointio/terraform-aws-ssm-agent/commit/b9e376ff9a092fe65dc5208da046fbbf4eeead48))
+* pin GitHub Actions to commit SHAs (INT-326) ([#79](https://github.com/masterpointio/terraform-aws-ssm-agent/issues/79)) ([0b99fdc](https://github.com/masterpointio/terraform-aws-ssm-agent/commit/0b99fdc09307f0500ac0927a0714b28efc9a2200))
+
 ## [1.8.1](https://github.com/masterpointio/terraform-aws-ssm-agent/compare/v1.8.0...v1.8.1) (2026-01-07)
 
 
